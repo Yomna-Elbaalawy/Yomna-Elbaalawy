@@ -15,6 +15,4 @@ I build projects across Python, computer vision, embedded systems, MATLAB/Simuli
 
 ## Tools and languages
 
-Python · OpenCV · MATLAB/Simulink · C/AVR-GCC · VHDL · Flask
-
-More project notes and pinned repositories will be added as the portfolio is updated.
+Python · OpenCV · MATLAB/Simulink · C/AVR-GCC · VHDL ·
